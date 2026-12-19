@@ -81,7 +81,7 @@
     show-download-progress: # optional
     # Whether to register the Java problem matcher (compiler errors/warnings and uncaught exceptions). Set to "false" to disable annotations.
     problem-matcher: # optional, default is true
-name: Build Android APK
+    name: Build Android APK
 
 on:
   workflow_dispatch:
@@ -111,5 +111,3 @@ jobs:
         with:
           name: app-debug
           path: app/build/outputs/apk/debug/app-debug.apk
-
-    
